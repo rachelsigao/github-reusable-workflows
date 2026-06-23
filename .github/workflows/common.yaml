@@ -1,3 +1,4 @@
+# This is a reusable workflow for CI/CD of a project. It builds a Docker image, pushes it to AWS ECR, and deploys it to an EKS cluster using Helm.
 # Reusable workflow name
 name: common-ci-cd
 
