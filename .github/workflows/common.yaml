@@ -4,7 +4,7 @@ name: common-ci-cd
 on:
   workflow_call: # This workflow is called by another workflow
     inputs:
-      project:   # Example: ecommerce
+      project:   # Example: roboshop
         required: true
         type: string
       component: # Example: cart
